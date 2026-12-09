@@ -1,4 +1,4 @@
-# Three of Cups, LLC
+# Matchmaking Web
 
 A friendship matchmaking platform where meaningful connections are formed through intentional pairings by a community weaver and therapist—not an algorithm.
 
@@ -8,7 +8,7 @@ A friendship matchmaking platform where meaningful connections are formed throug
 
 ## About the Project
 
-Three of Cups, LLC was created to address one of today's biggest social challenges: loneliness.
+This was created to address one of today's biggest social challenges: loneliness.
 
 While technology has made it easier than ever to connect online, genuine and lasting friendships have become increasingly difficult to build. Three of Cups offers a more intentional approach by matching individuals through human insight rather than automated algorithms.
 
@@ -103,8 +103,8 @@ project/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/threeofcups.git
-cd threeofcups
+git clone https://github.com/yourusername/matchmaking-web.git
+cd matchmaking-web
 ```
 
 ### Create a virtual environment
@@ -179,9 +179,9 @@ screenshots/
 
 ---
 
-## Why Three of Cups?
+## Why this site?
 
-Unlike traditional social networking or friendship apps that depend on algorithms, Three of Cups focuses on intentional human connection.
+Unlike traditional social networking or friendship apps that depend on algorithms, focuses on intentional human connection.
 
 Every match is thoughtfully created by a community weaver and therapist who understands that lasting friendships require:
 
@@ -241,14 +241,6 @@ git push origin feature-name
 This project is proprietary software developed for **Three of Cups, LLC**.
 
 Unauthorized copying, modification, distribution, or commercial use without permission is prohibited.
-
----
-
-## Contact
-
-**Three of Cups, LLC**
-
-🌐 Website: https://threeofcupsllc.com
 
 ---
 
